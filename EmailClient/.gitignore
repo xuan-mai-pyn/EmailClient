@@ -1,0 +1,7 @@
+Python/__pycache__/
+Python/tests/__pycache__/
+Python/*.py[cod]
+Java/target/
+Java/dependency-reduced-pom.xml
+CSharp/bin/
+CSharp/obj/

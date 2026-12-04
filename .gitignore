@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+Java/target/
+*.class
+CSharp/bin/
+CSharp/obj/
+.vs/
+.idea/
